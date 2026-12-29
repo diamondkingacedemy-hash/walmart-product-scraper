@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "walmart-product-scraper",
+  "title": "Walmart Product Scraper - Prices, Stock & Sellers",
+  "description": "Scrape Walmart.com products from keywords, search or category URLs, product URLs or item IDs: price, was-price, discount, rating, reviews, seller, stock, UPC and specs.",
+  "version": "0.1",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

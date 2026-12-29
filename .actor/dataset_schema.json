@@ -1,0 +1,59 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "image",
+          "name",
+          "price",
+          "wasPrice",
+          "discountPercent",
+          "rating",
+          "reviewsCount",
+          "sellerName",
+          "inStock",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "image": {
+            "label": "image",
+            "format": "image"
+          },
+          "name": {
+            "label": "name"
+          },
+          "price": {
+            "label": "price"
+          },
+          "wasPrice": {
+            "label": "wasPrice"
+          },
+          "discountPercent": {
+            "label": "discountPercent"
+          },
+          "rating": {
+            "label": "rating"
+          },
+          "reviewsCount": {
+            "label": "reviewsCount"
+          },
+          "sellerName": {
+            "label": "sellerName"
+          },
+          "inStock": {
+            "label": "inStock"
+          },
+          "url": {
+            "label": "url"
+          }
+        }
+      }
+    }
+  }
+}

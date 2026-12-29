@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Walmart products",
+  "properties": {
+    "products": {
+      "type": "string",
+      "title": "Products",
+      "description": "All scraped Walmart products in the default dataset.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

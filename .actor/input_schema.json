@@ -1,0 +1,98 @@
+{
+  "title": "Walmart Product Scraper input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchQueries": {
+      "title": "Search keywords",
+      "type": "array",
+      "editor": "stringList",
+      "description": "One Walmart search per keyword.",
+      "prefill": [
+        "air fryer"
+      ]
+    },
+    "startUrls": {
+      "title": "Walmart URLs",
+      "type": "array",
+      "editor": "requestListSources",
+      "description": "Search, category (/browse/...) or product (/ip/...) URLs."
+    },
+    "itemIds": {
+      "title": "Item IDs",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Walmart item IDs (the number at the end of a product URL)."
+    },
+    "maxItemsPerSearch": {
+      "title": "Max products per search or URL",
+      "type": "integer",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 1000,
+      "description": "Stop each search or URL after this many products."
+    },
+    "includeDetails": {
+      "title": "Open each product page for full details",
+      "type": "boolean",
+      "default": false,
+      "description": "Adds UPC, model, specs, all images and category path. Slower."
+    },
+    "sort": {
+      "title": "Sort",
+      "type": "string",
+      "editor": "select",
+      "default": "best_match",
+      "enum": [
+        "best_match",
+        "price_low",
+        "price_high",
+        "best_seller",
+        "rating_high",
+        "new"
+      ],
+      "enumTitles": [
+        "Best match",
+        "Price: low to high",
+        "Price: high to low",
+        "Best sellers",
+        "Highest rated",
+        "New"
+      ],
+      "description": "Order of search results."
+    },
+    "minPrice": {
+      "title": "Min price (USD)",
+      "type": "integer",
+      "minimum": 0,
+      "description": "Only products at or above this price."
+    },
+    "maxPrice": {
+      "title": "Max price (USD)",
+      "type": "integer",
+      "minimum": 0,
+      "description": "Only products at or below this price."
+    },
+    "maxConcurrency": {
+      "title": "Parallel requests",
+      "type": "integer",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20,
+      "description": "How many pages to fetch at once."
+    },
+    "proxyConfiguration": {
+      "title": "Proxy",
+      "type": "object",
+      "editor": "proxy",
+      "default": {
+        "useApifyProxy": true,
+        "apifyProxyGroups": [
+          "RESIDENTIAL"
+        ],
+        "apifyProxyCountry": "US"
+      },
+      "description": "US residential proxies work best on Walmart."
+    }
+  }
+}
